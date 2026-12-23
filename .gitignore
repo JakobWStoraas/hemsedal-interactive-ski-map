@@ -1,6 +1,9 @@
-# Ignore home-dir dotfiles except .gitignore
+# Ignore home-dir dotfiles except .gitignore and .github
 .*
 !.gitignore
+!.github/
+!.github/**
+public/api/
 
 node_modules/
 dist/
