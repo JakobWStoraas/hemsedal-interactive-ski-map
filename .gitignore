@@ -1,0 +1,10 @@
+# Ignore home-dir dotfiles except .gitignore
+.*
+!.gitignore
+
+node_modules/
+dist/
+dist-server/
+playwright-report/
+test-results/
+*.log

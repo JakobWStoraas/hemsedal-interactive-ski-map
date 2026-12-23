@@ -1,0 +1,204 @@
+{
+  "generatedAt": "2026-12-23T12:51:07.506Z",
+  "source": "OpenStreetMap (ODbL) via api.openstreetmap.org/api/0.6 & maps.mail.ru Overpass",
+  "osmTimestamp": "2026-12-23T12:49:21Z",
+  "notes": "Patches 2 Fjellnest magic carpets (l-512 S, l-513 T) absent from SkiStar /__api/mapbox/lifts/hemsedalskisenter and lists all 13 unique official SkiStar slopes tagged lit=yes or piste:lit=yes in OSM (excluding unreferenced ways and lit=no ways).",
+  "lifts": {
+    "l-512": {
+      "id": "l-512",
+      "code": "S",
+      "name": "Fjellnest 1",
+      "liftType": "conveyor",
+      "liftSubType": "conveyorbelt",
+      "osmId": "way/1418376808",
+      "osmName": "Transportheis 1",
+      "osmNodes": [
+        13034347204,
+        13034347205
+      ],
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.5258668,
+            60.8641504
+          ],
+          [
+            8.5257891,
+            60.8634907
+          ]
+        ]
+      },
+      "markerCoord": [
+        8.525828,
+        60.863821
+      ]
+    },
+    "l-513": {
+      "id": "l-513",
+      "code": "T",
+      "name": "Fjellnest 2",
+      "liftType": "conveyor",
+      "liftSubType": "conveyorbelt",
+      "osmId": "way/1418376809",
+      "osmName": "Transportheis 2",
+      "osmNodes": [
+        13034347206,
+        13034347207
+      ],
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.5254062,
+            60.8635108
+          ],
+          [
+            8.5253758,
+            60.8626763
+          ]
+        ]
+      },
+      "markerCoord": [
+        8.525391,
+        60.863094
+      ]
+    }
+  },
+  "litSlopes": [
+    {
+      "id": "s-234",
+      "number": "1",
+      "name": "Trolløypa",
+      "osmWayIds": [
+        "way/54135164"
+      ]
+    },
+    {
+      "id": "s-235",
+      "number": "2",
+      "name": "Valleløypa 1",
+      "osmWayIds": [
+        "way/160841900"
+      ]
+    },
+    {
+      "id": "s-240",
+      "number": "8",
+      "name": "Såhaugløypa",
+      "osmWayIds": [
+        "way/32663145"
+      ]
+    },
+    {
+      "id": "s-242",
+      "number": "10",
+      "name": "Hemsedalløypa",
+      "osmWayIds": [
+        "way/32663141"
+      ]
+    },
+    {
+      "id": "s-243",
+      "number": "11",
+      "name": "Turistløypa",
+      "osmWayIds": [
+        "way/23607131"
+      ]
+    },
+    {
+      "id": "s-244",
+      "number": "12",
+      "name": "Veslestølløypa",
+      "osmWayIds": [
+        "way/372847184"
+      ]
+    },
+    {
+      "id": "s-1004",
+      "number": "19",
+      "name": "Fjellsvingen",
+      "osmWayIds": [
+        "way/1482618020"
+      ]
+    },
+    {
+      "id": "s-253",
+      "number": "21",
+      "name": "Lialøypa",
+      "osmWayIds": [
+        "way/100769639"
+      ]
+    },
+    {
+      "id": "s-502",
+      "number": "32",
+      "name": "SkiStar Fun Ride",
+      "osmWayIds": [
+        "way/371177851"
+      ]
+    },
+    {
+      "id": "s-264",
+      "number": "33",
+      "name": "SkiStar Snow Park Blue",
+      "osmWayIds": [
+        "way/333368593"
+      ]
+    },
+    {
+      "id": "s-265",
+      "number": "34",
+      "name": "Valleløypa 2",
+      "osmWayIds": [
+        "way/404476577"
+      ]
+    },
+    {
+      "id": "s-268",
+      "number": "37",
+      "name": "Hagaløypa",
+      "osmWayIds": [
+        "way/404476579"
+      ]
+    },
+    {
+      "id": "s-269",
+      "number": "38",
+      "name": "Holdeløypa",
+      "osmWayIds": [
+        "way/160841895"
+      ]
+    }
+  ],
+  "litSlopeIds": [
+    "s-234",
+    "s-235",
+    "s-240",
+    "s-242",
+    "s-243",
+    "s-244",
+    "s-1004",
+    "s-253",
+    "s-502",
+    "s-264",
+    "s-265",
+    "s-268",
+    "s-269"
+  ],
+  "litSlopeNumbers": [
+    "1",
+    "2",
+    "8",
+    "10",
+    "11",
+    "12",
+    "19",
+    "21",
+    "32",
+    "33",
+    "34",
+    "37",
+    "38"
+  ]
+}

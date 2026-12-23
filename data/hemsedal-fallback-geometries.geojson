@@ -1,0 +1,4753 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "l-178",
+      "properties": {
+        "id": "l-178",
+        "category": "lift",
+        "code": "E",
+        "name": "Hollvin Express",
+        "liftType": "chairlift",
+        "liftSubType": "chair-8",
+        "markerCoord": [
+          8.513448,
+          60.859939
+        ],
+        "geometrySource": "skistar"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.513448,
+            60.859939
+          ],
+          [
+            8.512404,
+            60.854375
+          ],
+          [
+            8.51136,
+            60.848812
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "l-469",
+      "properties": {
+        "id": "l-469",
+        "category": "lift",
+        "code": "F",
+        "name": "Lodge Express",
+        "liftType": "chairlift",
+        "liftSubType": "chair-6",
+        "markerCoord": [
+          8.514196,
+          60.862197
+        ],
+        "geometrySource": "skistar"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.514196,
+            60.862197
+          ],
+          [
+            8.505979,
+            60.847254
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "l-180",
+      "properties": {
+        "id": "l-180",
+        "category": "lift",
+        "code": "G",
+        "name": "Roniheisen",
+        "liftType": "chairlift",
+        "liftSubType": "chair-4",
+        "markerCoord": [
+          8.489803,
+          60.854637
+        ],
+        "geometrySource": "skistar"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.489803,
+            60.854637
+          ],
+          [
+            8.470042,
+            60.859057
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "l-181",
+      "properties": {
+        "id": "l-181",
+        "category": "lift",
+        "code": "I",
+        "name": "Tindenheisen",
+        "liftType": "chairlift",
+        "liftSubType": "chair-4",
+        "markerCoord": [
+          8.495861,
+          60.855726
+        ],
+        "geometrySource": "skistar"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.495861,
+            60.855726
+          ],
+          [
+            8.497502,
+            60.839918
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "l-182",
+      "properties": {
+        "id": "l-182",
+        "category": "lift",
+        "code": "J",
+        "name": "Skarsnuten",
+        "liftType": "chairlift",
+        "liftSubType": "chair-2",
+        "markerCoord": [
+          8.500706,
+          60.860134
+        ],
+        "geometrySource": "skistar"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.500706,
+            60.860134
+          ],
+          [
+            8.491287,
+            60.861629
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "l-184",
+      "properties": {
+        "id": "l-184",
+        "category": "lift",
+        "code": "L",
+        "name": "Hamarheisen",
+        "liftType": "t-bar",
+        "liftSubType": "tbar",
+        "markerCoord": [
+          8.50516,
+          60.849537
+        ],
+        "geometrySource": "skistar"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.50516,
+            60.849537
+          ],
+          [
+            8.500976,
+            60.841642
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "l-187",
+      "properties": {
+        "id": "l-187",
+        "category": "lift",
+        "code": "N",
+        "name": "Totten 2",
+        "liftType": "t-bar",
+        "liftSubType": "tbar",
+        "markerCoord": [
+          8.516054,
+          60.841816
+        ],
+        "geometrySource": "skistar"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.516054,
+            60.841816
+          ],
+          [
+            8.531906,
+            60.838233
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "l-175",
+      "properties": {
+        "id": "l-175",
+        "category": "lift",
+        "code": "A1",
+        "name": "Valle 1",
+        "liftType": "button",
+        "liftSubType": "conveyorbelt",
+        "markerCoord": [
+          8.51634,
+          60.862065
+        ],
+        "geometrySource": "skistar"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.51634,
+            60.862065
+          ],
+          [
+            8.515847,
+            60.860811
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "l-174",
+      "properties": {
+        "id": "l-174",
+        "category": "lift",
+        "code": "A2",
+        "name": "Valle 2",
+        "liftType": "button",
+        "liftSubType": "button",
+        "markerCoord": [
+          8.516261,
+          60.862076
+        ],
+        "geometrySource": "skistar"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.516261,
+            60.862076
+          ],
+          [
+            8.515763,
+            60.860815
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "l-176",
+      "properties": {
+        "id": "l-176",
+        "category": "lift",
+        "code": "B1",
+        "name": "Fjellreven",
+        "liftType": "button",
+        "liftSubType": "button",
+        "markerCoord": [
+          8.517104,
+          60.862006
+        ],
+        "geometrySource": "skistar"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.517104,
+            60.862006
+          ],
+          [
+            8.519192,
+            60.859047
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "l-293",
+      "properties": {
+        "id": "l-293",
+        "category": "lift",
+        "code": "B2",
+        "name": "Fjellugla",
+        "liftType": "button",
+        "liftSubType": "tbar",
+        "markerCoord": [
+          8.517181,
+          60.862019
+        ],
+        "geometrySource": "skistar"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.517181,
+            60.862019
+          ],
+          [
+            8.519277,
+            60.859053
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "l-470",
+      "properties": {
+        "id": "l-470",
+        "category": "lift",
+        "code": "K",
+        "name": "Olaheisen",
+        "liftType": "button",
+        "liftSubType": "button",
+        "markerCoord": [
+          8.496122,
+          60.855287
+        ],
+        "geometrySource": "skistar"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.496122,
+            60.855287
+          ],
+          [
+            8.497246,
+            60.851729
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "l-185",
+      "properties": {
+        "id": "l-185",
+        "category": "lift",
+        "code": "M1",
+        "name": "Fjellheisen 1",
+        "liftType": "button",
+        "liftSubType": "button",
+        "markerCoord": [
+          8.510011,
+          60.84812
+        ],
+        "geometrySource": "skistar"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.510011,
+            60.84812
+          ],
+          [
+            8.508776,
+            60.842605
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "l-186",
+      "properties": {
+        "id": "l-186",
+        "category": "lift",
+        "code": "M2",
+        "name": "Fjellheisen 2",
+        "liftType": "button",
+        "liftSubType": "button",
+        "markerCoord": [
+          8.510165,
+          60.848187
+        ],
+        "geometrySource": "skistar"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.510165,
+            60.848187
+          ],
+          [
+            8.508715,
+            60.84187
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "l-188",
+      "properties": {
+        "id": "l-188",
+        "category": "lift",
+        "code": "O",
+        "name": "Ulven",
+        "liftType": "button",
+        "liftSubType": "button",
+        "markerCoord": [
+          8.514951,
+          60.862163
+        ],
+        "geometrySource": "skistar"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.514951,
+            60.862163
+          ],
+          [
+            8.514323,
+            60.861306
+          ],
+          [
+            8.514877,
+            60.860133
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "l-297",
+      "properties": {
+        "id": "l-297",
+        "category": "lift",
+        "code": "P",
+        "name": "Elgen",
+        "liftType": "button",
+        "liftSubType": "button",
+        "markerCoord": [
+          8.517622,
+          60.862077
+        ],
+        "geometrySource": "skistar"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.517622,
+            60.862077
+          ],
+          [
+            8.518441,
+            60.861729
+          ],
+          [
+            8.51926,
+            60.861383
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "l-414",
+      "properties": {
+        "id": "l-414",
+        "category": "lift",
+        "code": "R",
+        "name": "Totteskogheisen",
+        "liftType": "button",
+        "liftSubType": "button",
+        "markerCoord": [
+          8.534558,
+          60.860033
+        ],
+        "geometrySource": "skistar"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.534558,
+            60.860033
+          ],
+          [
+            8.524829,
+            60.858948
+          ],
+          [
+            8.519583,
+            60.859301
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "l-294",
+      "properties": {
+        "id": "l-294",
+        "category": "lift",
+        "code": "C",
+        "name": "Jerven",
+        "liftType": "conveyor",
+        "liftSubType": "conveyorbelt",
+        "markerCoord": [
+          8.519203,
+          60.86216
+        ],
+        "geometrySource": "skistar"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.519203,
+            60.86216
+          ],
+          [
+            8.520017,
+            60.862287
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "l-296",
+      "properties": {
+        "id": "l-296",
+        "category": "lift",
+        "code": "H",
+        "name": "Gaupa",
+        "liftType": "conveyor",
+        "liftSubType": "conveyorbelt",
+        "markerCoord": [
+          8.518023,
+          60.862273
+        ],
+        "geometrySource": "skistar"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.518023,
+            60.862273
+          ],
+          [
+            8.51912,
+            60.862155
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "l-477",
+      "properties": {
+        "id": "l-477",
+        "category": "lift",
+        "code": "Q",
+        "name": "Lille-Olav",
+        "liftType": "conveyor",
+        "liftSubType": "conveyorbelt",
+        "markerCoord": [
+          8.516787853608676,
+          60.86200959469572
+        ],
+        "geometrySource": "skistar"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.516787,
+            60.862009
+          ],
+          [
+            8.516673,
+            60.861402
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "l-512",
+      "properties": {
+        "id": "l-512",
+        "category": "lift",
+        "code": "S",
+        "name": "Fjellnest 1",
+        "liftType": "conveyor",
+        "liftSubType": "conveyorbelt",
+        "markerCoord": [
+          8.525828,
+          60.863821
+        ],
+        "geometrySource": "osm-patch",
+        "osmId": "way/1418376808"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.5258668,
+            60.8641504
+          ],
+          [
+            8.5257891,
+            60.8634907
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "l-513",
+      "properties": {
+        "id": "l-513",
+        "category": "lift",
+        "code": "T",
+        "name": "Fjellnest 2",
+        "liftType": "conveyor",
+        "liftSubType": "conveyorbelt",
+        "markerCoord": [
+          8.525391,
+          60.863094
+        ],
+        "geometrySource": "osm-patch",
+        "osmId": "way/1418376809"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.5254062,
+            60.8635108
+          ],
+          [
+            8.5253758,
+            60.8626763
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "s-234",
+      "properties": {
+        "id": "s-234",
+        "category": "slope",
+        "number": "1",
+        "name": "Trolløypa",
+        "difficulty": "green",
+        "isLit": true,
+        "markerCoord": [
+          8.514479,
+          60.861476
+        ],
+        "geometrySource": "skistar"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.51521,
+            60.859967
+          ],
+          [
+            8.515116,
+            60.860111
+          ],
+          [
+            8.515048,
+            60.860249
+          ],
+          [
+            8.514645,
+            60.861036
+          ],
+          [
+            8.514578,
+            60.861213
+          ],
+          [
+            8.514697,
+            60.861449
+          ],
+          [
+            8.514807,
+            60.861664
+          ],
+          [
+            8.515099,
+            60.861956
+          ],
+          [
+            8.515277,
+            60.862096
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "s-235",
+      "properties": {
+        "id": "s-235",
+        "category": "slope",
+        "number": "2",
+        "name": "Valleløypa 1",
+        "difficulty": "green",
+        "isLit": true,
+        "markerCoord": [
+          8.51571,
+          60.8615
+        ],
+        "geometrySource": "skistar"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.515761,
+            60.860813
+          ],
+          [
+            8.51557,
+            60.860887
+          ],
+          [
+            8.515532,
+            60.861002
+          ],
+          [
+            8.515703,
+            60.861478
+          ],
+          [
+            8.515898,
+            60.861921
+          ],
+          [
+            8.515937,
+            60.861996
+          ],
+          [
+            8.516032,
+            60.862044
+          ],
+          [
+            8.516264,
+            60.862076
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "s-236",
+      "properties": {
+        "id": "s-236",
+        "category": "slope",
+        "number": "3",
+        "name": "Hjallerløypa",
+        "difficulty": "black",
+        "isLit": false,
+        "markerCoord": [
+          8.517977,
+          60.852296
+        ],
+        "geometrySource": "skistar"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.514779,
+            60.851445
+          ],
+          [
+            8.51521,
+            60.851353
+          ],
+          [
+            8.515669,
+            60.851315
+          ],
+          [
+            8.516227,
+            60.851337
+          ],
+          [
+            8.516646,
+            60.851396
+          ],
+          [
+            8.517566,
+            60.851774
+          ],
+          [
+            8.517977,
+            60.852296
+          ],
+          [
+            8.517905,
+            60.852452
+          ],
+          [
+            8.517213,
+            60.853074
+          ],
+          [
+            8.517304,
+            60.853693
+          ],
+          [
+            8.517205,
+            60.854687
+          ],
+          [
+            8.517907,
+            60.855753
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "s-558",
+      "properties": {
+        "id": "s-558",
+        "category": "slope",
+        "number": "4",
+        "name": "Panoramaløypa",
+        "difficulty": "green",
+        "isLit": false,
+        "markerCoord": [
+          8.509996,
+          60.84979
+        ],
+        "geometrySource": "skistar"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.511206,
+            60.848409
+          ],
+          [
+            8.511963,
+            60.848562
+          ],
+          [
+            8.512166,
+            60.848778
+          ],
+          [
+            8.511918,
+            60.849126
+          ],
+          [
+            8.510919,
+            60.849549
+          ],
+          [
+            8.509996,
+            60.84979
+          ],
+          [
+            8.509238,
+            60.84979
+          ],
+          [
+            8.508755,
+            60.849667
+          ],
+          [
+            8.508173,
+            60.849453
+          ],
+          [
+            8.507536,
+            60.84941
+          ],
+          [
+            8.506505,
+            60.849165
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "s-237",
+      "properties": {
+        "id": "s-237",
+        "category": "slope",
+        "number": "6",
+        "name": "Tottenløypa",
+        "difficulty": "black",
+        "isLit": false,
+        "markerCoord": [
+          8.514138,
+          60.852887
+        ],
+        "geometrySource": "skistar"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.511918,
+            60.849126
+          ],
+          [
+            8.51226,
+            60.849789
+          ],
+          [
+            8.512337,
+            60.849979
+          ],
+          [
+            8.512405,
+            60.850147
+          ],
+          [
+            8.512694,
+            60.850275
+          ],
+          [
+            8.512806,
+            60.850471
+          ],
+          [
+            8.512661,
+            60.850675
+          ],
+          [
+            8.512314,
+            60.851021
+          ],
+          [
+            8.511982,
+            60.851183
+          ],
+          [
+            8.511284,
+            60.85169
+          ],
+          [
+            8.511066,
+            60.852102
+          ],
+          [
+            8.513344,
+            60.852687
+          ],
+          [
+            8.514138,
+            60.852887
+          ],
+          [
+            8.514734,
+            60.853183
+          ],
+          [
+            8.514824,
+            60.853389
+          ],
+          [
+            8.514729,
+            60.853645
+          ],
+          [
+            8.514485,
+            60.854249
+          ],
+          [
+            8.514236,
+            60.855316
+          ],
+          [
+            8.514264,
+            60.856036
+          ],
+          [
+            8.514278,
+            60.856899
+          ],
+          [
+            8.514218,
+            60.85787
+          ],
+          [
+            8.51429,
+            60.858232
+          ],
+          [
+            8.514808,
+            60.858599
+          ],
+          [
+            8.514868,
+            60.859012
+          ],
+          [
+            8.514445,
+            60.859594
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "s-239",
+      "properties": {
+        "id": "s-239",
+        "category": "slope",
+        "number": "7",
+        "name": "Kamelpukkelen",
+        "difficulty": "red",
+        "isLit": false,
+        "markerCoord": [
+          8.517907,
+          60.855753
+        ],
+        "geometrySource": "skistar"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.507624,
+            60.851114
+          ],
+          [
+            8.507913,
+            60.851318
+          ],
+          [
+            8.507928,
+            60.851532
+          ],
+          [
+            8.508038,
+            60.852301
+          ],
+          [
+            8.508128,
+            60.852727
+          ],
+          [
+            8.508469,
+            60.853082
+          ],
+          [
+            8.508985,
+            60.853288
+          ],
+          [
+            8.509625,
+            60.853544
+          ],
+          [
+            8.510733,
+            60.854097
+          ],
+          [
+            8.512027,
+            60.854799
+          ],
+          [
+            8.513061,
+            60.855089
+          ],
+          [
+            8.514236,
+            60.855316
+          ],
+          [
+            8.517478,
+            60.855636
+          ],
+          [
+            8.517907,
+            60.855753
+          ],
+          [
+            8.518487,
+            60.85598
+          ],
+          [
+            8.519602,
+            60.856235
+          ],
+          [
+            8.519733,
+            60.856333
+          ],
+          [
+            8.519865,
+            60.856958
+          ],
+          [
+            8.520342,
+            60.857766
+          ],
+          [
+            8.520355,
+            60.858095
+          ],
+          [
+            8.519972,
+            60.858549
+          ],
+          [
+            8.519661,
+            60.858721
+          ],
+          [
+            8.518561,
+            60.85896
+          ],
+          [
+            8.518068,
+            60.859154
+          ],
+          [
+            8.517702,
+            60.859363
+          ],
+          [
+            8.517592,
+            60.859472
+          ],
+          [
+            8.517086,
+            60.85997
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "s-240",
+      "properties": {
+        "id": "s-240",
+        "category": "slope",
+        "number": "8",
+        "name": "Såhaugløypa",
+        "difficulty": "black",
+        "isLit": true,
+        "markerCoord": [
+          8.505982,
+          60.856625
+        ],
+        "geometrySource": "skistar"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.506505,
+            60.849165
+          ],
+          [
+            8.507624,
+            60.851114
+          ],
+          [
+            8.506411,
+            60.851545
+          ],
+          [
+            8.506136,
+            60.852107
+          ],
+          [
+            8.505665,
+            60.852953
+          ],
+          [
+            8.505547,
+            60.853444
+          ],
+          [
+            8.505448,
+            60.854775
+          ],
+          [
+            8.505982,
+            60.856625
+          ],
+          [
+            8.506641,
+            60.857161
+          ],
+          [
+            8.5075,
+            60.857564
+          ],
+          [
+            8.508946,
+            60.857918
+          ],
+          [
+            8.510239,
+            60.858196
+          ],
+          [
+            8.512282,
+            60.858841
+          ],
+          [
+            8.512396,
+            60.859078
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "s-241",
+      "properties": {
+        "id": "s-241",
+        "category": "slope",
+        "number": "9",
+        "name": "Kuleløypa",
+        "difficulty": "black",
+        "isLit": false,
+        "markerCoord": [
+          8.504347,
+          60.855422
+        ],
+        "geometrySource": "skistar"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.505547,
+            60.853444
+          ],
+          [
+            8.504707,
+            60.853531
+          ],
+          [
+            8.504175,
+            60.853936
+          ],
+          [
+            8.504347,
+            60.855422
+          ],
+          [
+            8.504729,
+            60.856637
+          ],
+          [
+            8.505244,
+            60.857264
+          ],
+          [
+            8.507921,
+            60.858275
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "s-242",
+      "properties": {
+        "id": "s-242",
+        "category": "slope",
+        "number": "10",
+        "name": "Hemsedalløypa",
+        "difficulty": "blue",
+        "isLit": true,
+        "markerCoord": [
+          8.50193,
+          60.8552
+        ],
+        "geometrySource": "skistar"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.503546,
+            60.850376
+          ],
+          [
+            8.503724,
+            60.851129
+          ],
+          [
+            8.5036,
+            60.851393
+          ],
+          [
+            8.502677,
+            60.852253
+          ],
+          [
+            8.502345,
+            60.852859
+          ],
+          [
+            8.502153,
+            60.854373
+          ],
+          [
+            8.501917,
+            60.855199
+          ],
+          [
+            8.501682,
+            60.856025
+          ],
+          [
+            8.501925,
+            60.857254
+          ],
+          [
+            8.502205,
+            60.857617
+          ],
+          [
+            8.502709,
+            60.857847
+          ],
+          [
+            8.50383,
+            60.858152
+          ],
+          [
+            8.504651,
+            60.858285
+          ],
+          [
+            8.505872,
+            60.858319
+          ],
+          [
+            8.507921,
+            60.858275
+          ],
+          [
+            8.510239,
+            60.858657
+          ],
+          [
+            8.512396,
+            60.859078
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "s-243",
+      "properties": {
+        "id": "s-243",
+        "category": "slope",
+        "number": "11",
+        "name": "Turistløypa",
+        "difficulty": "green",
+        "isLit": true,
+        "markerCoord": [
+          8.492219,
+          60.855292
+        ],
+        "geometrySource": "skistar"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.510652,
+            60.848291
+          ],
+          [
+            8.509997,
+            60.848345
+          ],
+          [
+            8.509901,
+            60.848351
+          ],
+          [
+            8.509773,
+            60.848306
+          ],
+          [
+            8.509389,
+            60.848386
+          ],
+          [
+            8.508185,
+            60.848489
+          ],
+          [
+            8.507294,
+            60.848772
+          ],
+          [
+            8.506505,
+            60.849165
+          ],
+          [
+            8.505635,
+            60.849598
+          ],
+          [
+            8.505022,
+            60.849903
+          ],
+          [
+            8.503546,
+            60.850376
+          ],
+          [
+            8.501322,
+            60.850899
+          ],
+          [
+            8.499165,
+            60.850833
+          ],
+          [
+            8.498559,
+            60.850847
+          ],
+          [
+            8.497478,
+            60.851022
+          ],
+          [
+            8.496669,
+            60.851154
+          ],
+          [
+            8.492898,
+            60.851551
+          ],
+          [
+            8.491113,
+            60.852145
+          ],
+          [
+            8.49006,
+            60.85245
+          ],
+          [
+            8.489459,
+            60.853155
+          ],
+          [
+            8.489678,
+            60.853662
+          ],
+          [
+            8.490495,
+            60.854126
+          ],
+          [
+            8.491818,
+            60.854699
+          ],
+          [
+            8.492219,
+            60.855292
+          ],
+          [
+            8.492738,
+            60.855653
+          ],
+          [
+            8.493101,
+            60.85579
+          ],
+          [
+            8.493713,
+            60.855909
+          ],
+          [
+            8.493953,
+            60.855942
+          ],
+          [
+            8.495115,
+            60.856223
+          ],
+          [
+            8.49712,
+            60.856641
+          ],
+          [
+            8.497367,
+            60.856749
+          ],
+          [
+            8.497565,
+            60.856853
+          ],
+          [
+            8.498335,
+            60.85745
+          ],
+          [
+            8.498671,
+            60.857945
+          ],
+          [
+            8.499636,
+            60.858559
+          ],
+          [
+            8.500412,
+            60.858801
+          ],
+          [
+            8.502311,
+            60.859105
+          ],
+          [
+            8.503746,
+            60.859075
+          ],
+          [
+            8.504339,
+            60.859123
+          ],
+          [
+            8.505282,
+            60.859102
+          ],
+          [
+            8.506611,
+            60.858837
+          ],
+          [
+            8.507693,
+            60.858729
+          ],
+          [
+            8.510958,
+            60.858937
+          ],
+          [
+            8.512396,
+            60.859078
+          ],
+          [
+            8.514445,
+            60.859594
+          ],
+          [
+            8.514425,
+            60.859759
+          ],
+          [
+            8.514423,
+            60.860013
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "s-244",
+      "properties": {
+        "id": "s-244",
+        "category": "slope",
+        "number": "12",
+        "name": "Veslestølløypa",
+        "difficulty": "green",
+        "isLit": true,
+        "markerCoord": [
+          8.494478,
+          60.854621
+        ],
+        "geometrySource": "skistar"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.491113,
+            60.852145
+          ],
+          [
+            8.49127,
+            60.852577
+          ],
+          [
+            8.491664,
+            60.853027
+          ],
+          [
+            8.492453,
+            60.853399
+          ],
+          [
+            8.494478,
+            60.854621
+          ],
+          [
+            8.495201,
+            60.855218
+          ],
+          [
+            8.496486,
+            60.855602
+          ],
+          [
+            8.496682,
+            60.856069
+          ],
+          [
+            8.49712,
+            60.856641
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "s-245",
+      "properties": {
+        "id": "s-245",
+        "category": "slope",
+        "number": "13",
+        "name": "Roniløypa",
+        "difficulty": "red",
+        "isLit": false,
+        "markerCoord": [
+          8.472979,
+          60.858716
+        ],
+        "geometrySource": "skistar"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.469734,
+            60.859127
+          ],
+          [
+            8.469624,
+            60.859179
+          ],
+          [
+            8.469749,
+            60.859282
+          ],
+          [
+            8.470095,
+            60.859364
+          ],
+          [
+            8.470397,
+            60.859386
+          ],
+          [
+            8.470917,
+            60.859331
+          ],
+          [
+            8.472979,
+            60.858716
+          ],
+          [
+            8.474977,
+            60.858302
+          ],
+          [
+            8.475419,
+            60.858105
+          ],
+          [
+            8.475887,
+            60.857591
+          ],
+          [
+            8.47679,
+            60.85687
+          ],
+          [
+            8.477203,
+            60.856207
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "s-246",
+      "properties": {
+        "id": "s-246",
+        "category": "slope",
+        "number": "14",
+        "name": "Midtløypa",
+        "difficulty": "blue",
+        "isLit": false,
+        "markerCoord": [
+          8.477204,
+          60.856208
+        ],
+        "geometrySource": "skistar"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.469734,
+            60.859127
+          ],
+          [
+            8.469597,
+            60.859107
+          ],
+          [
+            8.469681,
+            60.858929
+          ],
+          [
+            8.470243,
+            60.858747
+          ],
+          [
+            8.470769,
+            60.85847
+          ],
+          [
+            8.471434,
+            60.858261
+          ],
+          [
+            8.472668,
+            60.857613
+          ],
+          [
+            8.474121,
+            60.857122
+          ],
+          [
+            8.476314,
+            60.856475
+          ],
+          [
+            8.477204,
+            60.856208
+          ],
+          [
+            8.479388,
+            60.855241
+          ],
+          [
+            8.480296,
+            60.854722
+          ],
+          [
+            8.481578,
+            60.854113
+          ],
+          [
+            8.483495,
+            60.853982
+          ],
+          [
+            8.485692,
+            60.853918
+          ],
+          [
+            8.488596,
+            60.853869
+          ],
+          [
+            8.489587,
+            60.853872
+          ],
+          [
+            8.490547,
+            60.854469
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "s-247",
+      "properties": {
+        "id": "s-247",
+        "category": "slope",
+        "number": "15",
+        "name": "Røggeløypa",
+        "difficulty": "red",
+        "isLit": false,
+        "markerCoord": [
+          8.473845,
+          60.855145
+        ],
+        "geometrySource": "skistar"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.470769,
+            60.85847
+          ],
+          [
+            8.470876,
+            60.857253
+          ],
+          [
+            8.470908,
+            60.856602
+          ],
+          [
+            8.471086,
+            60.856128
+          ],
+          [
+            8.471622,
+            60.855724
+          ],
+          [
+            8.472041,
+            60.855571
+          ],
+          [
+            8.473845,
+            60.855145
+          ],
+          [
+            8.474465,
+            60.854967
+          ],
+          [
+            8.477045,
+            60.854483
+          ],
+          [
+            8.478022,
+            60.853862
+          ],
+          [
+            8.479041,
+            60.853741
+          ],
+          [
+            8.4802,
+            60.853762
+          ],
+          [
+            8.48162,
+            60.85412
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "s-248",
+      "properties": {
+        "id": "s-248",
+        "category": "slope",
+        "number": "16",
+        "name": "Veslebreidalen",
+        "difficulty": "blue",
+        "isLit": false,
+        "markerCoord": [
+          8.480886,
+          60.845141
+        ],
+        "geometrySource": "skistar"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.497924,
+            60.839714
+          ],
+          [
+            8.497603,
+            60.840253
+          ],
+          [
+            8.497003,
+            60.840952
+          ],
+          [
+            8.495682,
+            60.84182
+          ],
+          [
+            8.495188,
+            60.842038
+          ],
+          [
+            8.492896,
+            60.842879
+          ],
+          [
+            8.491972,
+            60.843014
+          ],
+          [
+            8.488893,
+            60.843003
+          ],
+          [
+            8.486342,
+            60.843367
+          ],
+          [
+            8.484259,
+            60.843757
+          ],
+          [
+            8.482596,
+            60.844172
+          ],
+          [
+            8.48156,
+            60.844615
+          ],
+          [
+            8.480886,
+            60.845141
+          ],
+          [
+            8.48071,
+            60.84552
+          ],
+          [
+            8.480903,
+            60.845945
+          ],
+          [
+            8.482173,
+            60.847195
+          ],
+          [
+            8.482722,
+            60.848215
+          ],
+          [
+            8.482968,
+            60.84837
+          ],
+          [
+            8.484735,
+            60.849067
+          ],
+          [
+            8.487236,
+            60.850324
+          ],
+          [
+            8.487762,
+            60.850695
+          ],
+          [
+            8.488031,
+            60.851385
+          ],
+          [
+            8.488263,
+            60.851878
+          ],
+          [
+            8.489459,
+            60.853155
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "s-249",
+      "properties": {
+        "id": "s-249",
+        "category": "slope",
+        "number": "17",
+        "name": "Skarløypa",
+        "difficulty": "red",
+        "isLit": false,
+        "markerCoord": [
+          8.489834,
+          60.846156
+        ],
+        "geometrySource": "skistar"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.496712,
+            60.842829
+          ],
+          [
+            8.495765,
+            60.843301
+          ],
+          [
+            8.494934,
+            60.844198
+          ],
+          [
+            8.494109,
+            60.844689
+          ],
+          [
+            8.4933,
+            60.844903
+          ],
+          [
+            8.491729,
+            60.845138
+          ],
+          [
+            8.490625,
+            60.845889
+          ],
+          [
+            8.489834,
+            60.846156
+          ],
+          [
+            8.487878,
+            60.84642
+          ],
+          [
+            8.486293,
+            60.846551
+          ],
+          [
+            8.486024,
+            60.847469
+          ],
+          [
+            8.486321,
+            60.848434
+          ],
+          [
+            8.486652,
+            60.849379
+          ],
+          [
+            8.487236,
+            60.850324
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "s-250",
+      "properties": {
+        "id": "s-250",
+        "category": "slope",
+        "number": "18",
+        "name": "Tindenløypa",
+        "difficulty": "red",
+        "isLit": false,
+        "markerCoord": [
+          8.495165,
+          60.846099
+        ],
+        "geometrySource": "skistar"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.495682,
+            60.84182
+          ],
+          [
+            8.495818,
+            60.842346
+          ],
+          [
+            8.496712,
+            60.842829
+          ],
+          [
+            8.497313,
+            60.843375
+          ],
+          [
+            8.497539,
+            60.844041
+          ],
+          [
+            8.497569,
+            60.844404
+          ],
+          [
+            8.497451,
+            60.844847
+          ],
+          [
+            8.49637,
+            60.845239
+          ],
+          [
+            8.495165,
+            60.846099
+          ],
+          [
+            8.49377,
+            60.847259
+          ],
+          [
+            8.493878,
+            60.847917
+          ],
+          [
+            8.49332,
+            60.849078
+          ],
+          [
+            8.492526,
+            60.850071
+          ],
+          [
+            8.49214,
+            60.850687
+          ],
+          [
+            8.491003,
+            60.851286
+          ],
+          [
+            8.489629,
+            60.851511
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "s-1004",
+      "properties": {
+        "id": "s-1004",
+        "category": "slope",
+        "number": "19",
+        "name": "Fjellsvingen",
+        "difficulty": "green",
+        "isLit": true,
+        "markerCoord": [
+          8.50828,
+          60.847811
+        ],
+        "geometrySource": "skistar"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.506505,
+            60.847075
+          ],
+          [
+            8.507456,
+            60.847432
+          ],
+          [
+            8.50828,
+            60.847811
+          ],
+          [
+            8.508863,
+            60.8481
+          ],
+          [
+            8.509811,
+            60.848331
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "s-252",
+      "properties": {
+        "id": "s-252",
+        "category": "slope",
+        "number": "20",
+        "name": "SkiStar Snow Park Red",
+        "difficulty": "red",
+        "isLit": false,
+        "markerCoord": [
+          8.495989,
+          60.85344
+        ],
+        "geometrySource": "skistar"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.497053,
+            60.851482
+          ],
+          [
+            8.49672,
+            60.85166
+          ],
+          [
+            8.496105,
+            60.852726
+          ],
+          [
+            8.495989,
+            60.85344
+          ],
+          [
+            8.495598,
+            60.853979
+          ],
+          [
+            8.495335,
+            60.85477
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "s-253",
+      "properties": {
+        "id": "s-253",
+        "category": "slope",
+        "number": "21",
+        "name": "Lialøypa",
+        "difficulty": "blue",
+        "isLit": true,
+        "markerCoord": [
+          8.497186,
+          60.853459
+        ],
+        "geometrySource": "skistar"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.498559,
+            60.850847
+          ],
+          [
+            8.498405,
+            60.851253
+          ],
+          [
+            8.497996,
+            60.851944
+          ],
+          [
+            8.497186,
+            60.853459
+          ],
+          [
+            8.496578,
+            60.854795
+          ],
+          [
+            8.496486,
+            60.855602
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "s-563",
+      "properties": {
+        "id": "s-563",
+        "category": "slope",
+        "number": "22",
+        "name": "Dortheløypa",
+        "difficulty": "blue",
+        "isLit": false,
+        "markerCoord": [
+          8.500056,
+          60.857808
+        ],
+        "geometrySource": "skistar"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.499165,
+            60.850833
+          ],
+          [
+            8.497883,
+            60.856366
+          ],
+          [
+            8.499198,
+            60.857735
+          ],
+          [
+            8.500056,
+            60.857808
+          ],
+          [
+            8.501034,
+            60.857704
+          ],
+          [
+            8.501601,
+            60.857611
+          ],
+          [
+            8.502205,
+            60.857617
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "s-255",
+      "properties": {
+        "id": "s-255",
+        "category": "slope",
+        "number": "23",
+        "name": "Bergaløypa",
+        "difficulty": "red",
+        "isLit": false,
+        "markerCoord": [
+          8.501509,
+          60.845572
+        ],
+        "geometrySource": "skistar"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.500988,
+            60.841649
+          ],
+          [
+            8.501078,
+            60.842026
+          ],
+          [
+            8.500915,
+            60.842161
+          ],
+          [
+            8.500801,
+            60.842993
+          ],
+          [
+            8.501123,
+            60.843383
+          ],
+          [
+            8.50194,
+            60.844241
+          ],
+          [
+            8.502063,
+            60.844711
+          ],
+          [
+            8.502062,
+            60.844993
+          ],
+          [
+            8.501549,
+            60.845393
+          ],
+          [
+            8.501509,
+            60.845572
+          ],
+          [
+            8.501728,
+            60.845904
+          ],
+          [
+            8.501801,
+            60.846189
+          ],
+          [
+            8.50159,
+            60.846898
+          ],
+          [
+            8.501908,
+            60.847515
+          ],
+          [
+            8.502284,
+            60.848544
+          ],
+          [
+            8.502956,
+            60.849326
+          ],
+          [
+            8.503242,
+            60.849833
+          ],
+          [
+            8.503421,
+            60.850146
+          ],
+          [
+            8.503546,
+            60.850376
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "s-256",
+      "properties": {
+        "id": "s-256",
+        "category": "slope",
+        "number": "24",
+        "name": "Hamarløypa",
+        "difficulty": "red",
+        "isLit": false,
+        "markerCoord": [
+          8.503808,
+          60.845157
+        ],
+        "geometrySource": "skistar"
+      },
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              8.501499,
+              60.841297
+            ],
+            [
+              8.501413,
+              60.841863
+            ],
+            [
+              8.501596,
+              60.842175
+            ],
+            [
+              8.502271,
+              60.843262
+            ],
+            [
+              8.502504,
+              60.843637
+            ],
+            [
+              8.502687,
+              60.843957
+            ],
+            [
+              8.502781,
+              60.844209
+            ],
+            [
+              8.503245,
+              60.844832
+            ],
+            [
+              8.503808,
+              60.845157
+            ],
+            [
+              8.504524,
+              60.845457
+            ],
+            [
+              8.506021,
+              60.846094
+            ],
+            [
+              8.506558,
+              60.846536
+            ],
+            [
+              8.506403,
+              60.847807
+            ],
+            [
+              8.506746,
+              60.848529
+            ],
+            [
+              8.506505,
+              60.849165
+            ]
+          ],
+          [
+            [
+              8.50241,
+              60.843419
+            ],
+            [
+              8.502398,
+              60.843239
+            ],
+            [
+              8.502501,
+              60.843094
+            ],
+            [
+              8.502669,
+              60.84294
+            ],
+            [
+              8.502938,
+              60.842822
+            ],
+            [
+              8.503344,
+              60.842643
+            ],
+            [
+              8.503656,
+              60.842421
+            ],
+            [
+              8.503893,
+              60.842201
+            ],
+            [
+              8.503994,
+              60.841932
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "s-257",
+      "properties": {
+        "id": "s-257",
+        "category": "slope",
+        "number": "25",
+        "name": "Hallinghovdløypa",
+        "difficulty": "blue",
+        "isLit": false,
+        "markerCoord": [
+          8.509057,
+          60.846131
+        ],
+        "geometrySource": "skistar"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.508103,
+            60.842473
+          ],
+          [
+            8.508092,
+            60.842646
+          ],
+          [
+            8.50809,
+            60.842847
+          ],
+          [
+            8.508106,
+            60.842963
+          ],
+          [
+            8.508787,
+            60.844985
+          ],
+          [
+            8.509057,
+            60.846131
+          ],
+          [
+            8.509242,
+            60.847293
+          ],
+          [
+            8.509275,
+            60.847709
+          ],
+          [
+            8.508989,
+            60.848108
+          ],
+          [
+            8.508601,
+            60.848342
+          ],
+          [
+            8.508185,
+            60.848489
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "s-258",
+      "properties": {
+        "id": "s-258",
+        "category": "slope",
+        "number": "26",
+        "name": "Fjelløypa",
+        "difficulty": "green",
+        "isLit": false,
+        "markerCoord": [
+          8.512856,
+          60.84401
+        ],
+        "geometrySource": "skistar"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.515437,
+            60.841903
+          ],
+          [
+            8.515714,
+            60.842018
+          ],
+          [
+            8.51589,
+            60.842091
+          ],
+          [
+            8.516045,
+            60.842509
+          ],
+          [
+            8.514411,
+            60.843299
+          ],
+          [
+            8.51409,
+            60.843691
+          ],
+          [
+            8.513756,
+            60.843843
+          ],
+          [
+            8.512856,
+            60.84401
+          ],
+          [
+            8.512323,
+            60.844586
+          ],
+          [
+            8.511495,
+            60.845117
+          ],
+          [
+            8.510948,
+            60.846134
+          ],
+          [
+            8.511062,
+            60.846891
+          ],
+          [
+            8.510869,
+            60.847975
+          ],
+          [
+            8.510652,
+            60.848291
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "s-259",
+      "properties": {
+        "id": "s-259",
+        "category": "slope",
+        "number": "27",
+        "name": "Solløypa",
+        "difficulty": "green",
+        "isLit": false,
+        "markerCoord": [
+          8.525907,
+          60.838286
+        ],
+        "geometrySource": "skistar"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.531056,
+            60.838425
+          ],
+          [
+            8.530847,
+            60.838333
+          ],
+          [
+            8.530524,
+            60.838325
+          ],
+          [
+            8.529746,
+            60.838514
+          ],
+          [
+            8.528831,
+            60.838594
+          ],
+          [
+            8.525907,
+            60.838286
+          ],
+          [
+            8.523249,
+            60.839169
+          ],
+          [
+            8.521388,
+            60.839699
+          ],
+          [
+            8.518711,
+            60.84065
+          ],
+          [
+            8.516124,
+            60.841468
+          ],
+          [
+            8.515476,
+            60.841704
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "s-260",
+      "properties": {
+        "id": "s-260",
+        "category": "slope",
+        "number": "28",
+        "name": "Fjellvegen",
+        "difficulty": "green",
+        "isLit": false,
+        "markerCoord": [
+          8.500917,
+          60.841111
+        ],
+        "geometrySource": "skistar"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.497526,
+            60.83981
+          ],
+          [
+            8.497583,
+            60.839716
+          ],
+          [
+            8.497924,
+            60.839714
+          ],
+          [
+            8.498489,
+            60.839746
+          ],
+          [
+            8.4997,
+            60.840001
+          ],
+          [
+            8.500605,
+            60.840801
+          ],
+          [
+            8.500917,
+            60.841111
+          ],
+          [
+            8.502411,
+            60.841521
+          ],
+          [
+            8.503028,
+            60.841619
+          ],
+          [
+            8.503382,
+            60.841717
+          ],
+          [
+            8.503994,
+            60.841932
+          ],
+          [
+            8.504618,
+            60.842156
+          ],
+          [
+            8.505337,
+            60.842263
+          ],
+          [
+            8.506762,
+            60.842304
+          ],
+          [
+            8.508143,
+            60.842458
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "s-262",
+      "properties": {
+        "id": "s-262",
+        "category": "slope",
+        "number": "30",
+        "name": "Superbreidalen",
+        "difficulty": "blue",
+        "isLit": false,
+        "markerCoord": [
+          8.488055,
+          60.840875
+        ],
+        "geometrySource": "skistar"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.497003,
+            60.840952
+          ],
+          [
+            8.496165,
+            60.841145
+          ],
+          [
+            8.494082,
+            60.84138
+          ],
+          [
+            8.49171,
+            60.841092
+          ],
+          [
+            8.489337,
+            60.841266
+          ],
+          [
+            8.488844,
+            60.841037
+          ],
+          [
+            8.488055,
+            60.840875
+          ],
+          [
+            8.48615,
+            60.841011
+          ],
+          [
+            8.485694,
+            60.84119
+          ],
+          [
+            8.483594,
+            60.842406
+          ],
+          [
+            8.483495,
+            60.842623
+          ],
+          [
+            8.484259,
+            60.843757
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "s-263",
+      "properties": {
+        "id": "s-263",
+        "category": "slope",
+        "number": "31",
+        "name": "Transporten",
+        "difficulty": "green",
+        "isLit": false,
+        "markerCoord": [
+          8.514773,
+          60.851446
+        ],
+        "geometrySource": "skistar"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.518896,
+            60.84979
+          ],
+          [
+            8.518612,
+            60.84973
+          ],
+          [
+            8.517772,
+            60.850005
+          ],
+          [
+            8.516485,
+            60.850579
+          ],
+          [
+            8.516145,
+            60.850782
+          ],
+          [
+            8.515752,
+            60.851009
+          ],
+          [
+            8.515263,
+            60.851227
+          ],
+          [
+            8.514773,
+            60.851446
+          ],
+          [
+            8.514162,
+            60.851376
+          ],
+          [
+            8.513264,
+            60.85148
+          ],
+          [
+            8.512413,
+            60.851609
+          ],
+          [
+            8.510966,
+            60.851486
+          ],
+          [
+            8.5101,
+            60.851566
+          ],
+          [
+            8.508905,
+            60.851305
+          ],
+          [
+            8.507623,
+            60.851111
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "s-502",
+      "properties": {
+        "id": "s-502",
+        "category": "slope",
+        "number": "32",
+        "name": "SkiStar Fun Ride",
+        "difficulty": "green-park",
+        "isLit": true,
+        "markerCoord": [
+          8.506873,
+          60.860561
+        ],
+        "geometrySource": "skistar"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.504339,
+            60.859123
+          ],
+          [
+            8.504431,
+            60.859484
+          ],
+          [
+            8.504018,
+            60.860297
+          ],
+          [
+            8.504027,
+            60.860389
+          ],
+          [
+            8.504142,
+            60.860451
+          ],
+          [
+            8.504356,
+            60.860448
+          ],
+          [
+            8.504536,
+            60.860408
+          ],
+          [
+            8.505663,
+            60.859856
+          ],
+          [
+            8.507418,
+            60.859374
+          ],
+          [
+            8.507715,
+            60.859401
+          ],
+          [
+            8.507772,
+            60.859477
+          ],
+          [
+            8.507772,
+            60.859573
+          ],
+          [
+            8.50728,
+            60.86016
+          ],
+          [
+            8.5069,
+            60.860445
+          ],
+          [
+            8.506873,
+            60.860561
+          ],
+          [
+            8.506998,
+            60.860654
+          ],
+          [
+            8.507234,
+            60.860706
+          ],
+          [
+            8.507518,
+            60.860712
+          ],
+          [
+            8.508617,
+            60.86056
+          ],
+          [
+            8.509029,
+            60.860404
+          ],
+          [
+            8.509403,
+            60.860156
+          ],
+          [
+            8.509691,
+            60.860035
+          ],
+          [
+            8.510221,
+            60.859994
+          ],
+          [
+            8.510844,
+            60.86007
+          ],
+          [
+            8.51104,
+            60.860081
+          ],
+          [
+            8.511546,
+            60.860239
+          ],
+          [
+            8.512187,
+            60.860295
+          ],
+          [
+            8.512554,
+            60.860233
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "s-264",
+      "properties": {
+        "id": "s-264",
+        "category": "slope",
+        "number": "33",
+        "name": "SkiStar Snow Park Blue",
+        "difficulty": "blue-park",
+        "isLit": true,
+        "markerCoord": [
+          8.495668,
+          60.852637
+        ],
+        "geometrySource": "skistar"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.49672,
+            60.85166
+          ],
+          [
+            8.495657,
+            60.851843
+          ],
+          [
+            8.495552,
+            60.852094
+          ],
+          [
+            8.495604,
+            60.852632
+          ],
+          [
+            8.495206,
+            60.853196
+          ],
+          [
+            8.495109,
+            60.853702
+          ],
+          [
+            8.495125,
+            60.854574
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "s-265",
+      "properties": {
+        "id": "s-265",
+        "category": "slope",
+        "number": "34",
+        "name": "Valleløypa 2",
+        "difficulty": "green",
+        "isLit": true,
+        "markerCoord": [
+          8.516377,
+          60.861643
+        ],
+        "geometrySource": "skistar"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.515844,
+            60.860806
+          ],
+          [
+            8.516033,
+            60.860862
+          ],
+          [
+            8.51612,
+            60.860954
+          ],
+          [
+            8.5162,
+            60.861306
+          ],
+          [
+            8.516377,
+            60.861643
+          ],
+          [
+            8.516552,
+            60.861811
+          ],
+          [
+            8.516632,
+            60.861958
+          ],
+          [
+            8.516632,
+            60.862016
+          ],
+          [
+            8.516598,
+            60.862059
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "s-268",
+      "properties": {
+        "id": "s-268",
+        "category": "slope",
+        "number": "37",
+        "name": "Hagaløypa",
+        "difficulty": "green",
+        "isLit": true,
+        "markerCoord": [
+          8.51756,
+          60.8609
+        ],
+        "geometrySource": "skistar"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.518161,
+            60.860052
+          ],
+          [
+            8.517565,
+            60.860932
+          ],
+          [
+            8.516991,
+            60.861771
+          ],
+          [
+            8.517021,
+            60.861859
+          ],
+          [
+            8.517168,
+            60.861913
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "s-269",
+      "properties": {
+        "id": "s-269",
+        "category": "slope",
+        "number": "38",
+        "name": "Holdeløypa",
+        "difficulty": "green",
+        "isLit": true,
+        "markerCoord": [
+          8.51824,
+          60.861
+        ],
+        "geometrySource": "skistar"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.518727,
+            60.860165
+          ],
+          [
+            8.518242,
+            60.861008
+          ],
+          [
+            8.517757,
+            60.861851
+          ],
+          [
+            8.517254,
+            60.861915
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "s-270",
+      "properties": {
+        "id": "s-270",
+        "category": "slope",
+        "number": "39",
+        "name": "Omveien",
+        "difficulty": "green",
+        "isLit": false,
+        "markerCoord": [
+          8.51936,
+          60.8611
+        ],
+        "geometrySource": "skistar"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.517086,
+            60.85997
+          ],
+          [
+            8.517863,
+            60.860018
+          ],
+          [
+            8.518161,
+            60.860052
+          ],
+          [
+            8.518461,
+            60.860084
+          ],
+          [
+            8.518539,
+            60.860097
+          ],
+          [
+            8.518647,
+            60.860125
+          ],
+          [
+            8.518727,
+            60.860165
+          ],
+          [
+            8.518945,
+            60.860185
+          ],
+          [
+            8.519902,
+            60.86036
+          ],
+          [
+            8.520389,
+            60.860428
+          ],
+          [
+            8.520556,
+            60.86046
+          ],
+          [
+            8.520672,
+            60.860512
+          ],
+          [
+            8.520649,
+            60.860606
+          ],
+          [
+            8.520632,
+            60.860628
+          ],
+          [
+            8.520501,
+            60.860709
+          ],
+          [
+            8.520113,
+            60.860807
+          ],
+          [
+            8.5196,
+            60.860932
+          ],
+          [
+            8.519854,
+            60.860998
+          ],
+          [
+            8.519278,
+            60.861226
+          ],
+          [
+            8.519257,
+            60.861577
+          ],
+          [
+            8.518912,
+            60.861804
+          ],
+          [
+            8.517631,
+            60.862071
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "s-273",
+      "properties": {
+        "id": "s-273",
+        "category": "slope",
+        "number": "41",
+        "name": "Bekkeløypa",
+        "difficulty": "green",
+        "isLit": false,
+        "markerCoord": [
+          8.513206,
+          60.860508
+        ],
+        "geometrySource": "skistar"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.512396,
+            60.859078
+          ],
+          [
+            8.512468,
+            60.859557
+          ],
+          [
+            8.512519,
+            60.860198
+          ],
+          [
+            8.51313,
+            60.860546
+          ],
+          [
+            8.513696,
+            60.860826
+          ],
+          [
+            8.514212,
+            60.862461
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "s-557",
+      "properties": {
+        "id": "s-557",
+        "category": "slope",
+        "number": "43",
+        "name": "Ski Cross Arena",
+        "difficulty": "blue-park",
+        "isLit": false,
+        "markerCoord": [
+          8.503933,
+          60.858629
+        ],
+        "geometrySource": "skistar"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.499198,
+            60.857735
+          ],
+          [
+            8.499394,
+            60.857912
+          ],
+          [
+            8.500035,
+            60.857994
+          ],
+          [
+            8.501461,
+            60.858038
+          ],
+          [
+            8.501661,
+            60.858074
+          ],
+          [
+            8.501755,
+            60.858156
+          ],
+          [
+            8.501851,
+            60.858339
+          ],
+          [
+            8.502007,
+            60.858429
+          ],
+          [
+            8.502339,
+            60.858441
+          ],
+          [
+            8.502842,
+            60.858336
+          ],
+          [
+            8.503151,
+            60.85835
+          ],
+          [
+            8.503556,
+            60.858586
+          ],
+          [
+            8.503933,
+            60.858629
+          ],
+          [
+            8.504259,
+            60.858594
+          ],
+          [
+            8.504695,
+            60.858694
+          ],
+          [
+            8.504987,
+            60.85871
+          ],
+          [
+            8.505264,
+            60.858645
+          ],
+          [
+            8.505388,
+            60.85856
+          ],
+          [
+            8.505568,
+            60.858569
+          ],
+          [
+            8.505656,
+            60.858629
+          ],
+          [
+            8.505626,
+            60.858711
+          ],
+          [
+            8.505702,
+            60.858775
+          ],
+          [
+            8.50585,
+            60.858788
+          ],
+          [
+            8.506611,
+            60.858837
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "s-564",
+      "properties": {
+        "id": "s-564",
+        "category": "slope",
+        "number": "44",
+        "name": "Tjernløypa",
+        "difficulty": "green",
+        "isLit": false,
+        "markerCoord": [
+          8.51143,
+          60.841568
+        ],
+        "geometrySource": "skistar"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.504187,
+            60.842005
+          ],
+          [
+            8.505168,
+            60.841806
+          ],
+          [
+            8.508555,
+            60.841366
+          ],
+          [
+            8.510001,
+            60.841188
+          ],
+          [
+            8.510975,
+            60.841335
+          ],
+          [
+            8.51143,
+            60.841568
+          ],
+          [
+            8.511893,
+            60.841798
+          ],
+          [
+            8.51264,
+            60.842051
+          ],
+          [
+            8.513469,
+            60.842174
+          ],
+          [
+            8.514653,
+            60.842114
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "s-584",
+      "properties": {
+        "id": "s-584",
+        "category": "slope",
+        "number": "45",
+        "name": "Utsikten",
+        "difficulty": "red",
+        "isLit": false,
+        "markerCoord": [
+          8.49898,
+          60.841971
+        ],
+        "geometrySource": "skistar"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.501078,
+            60.842026
+          ],
+          [
+            8.500265,
+            60.841931
+          ],
+          [
+            8.49898,
+            60.841971
+          ],
+          [
+            8.497833,
+            60.842204
+          ],
+          [
+            8.496712,
+            60.842829
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "s-585",
+      "properties": {
+        "id": "s-585",
+        "category": "slope",
+        "number": "46",
+        "name": "Hjemveien",
+        "difficulty": "green",
+        "isLit": false,
+        "markerCoord": [
+          8.512478,
+          60.84247
+        ],
+        "geometrySource": "skistar"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.508873,
+            60.842553
+          ],
+          [
+            8.509296,
+            60.842371
+          ],
+          [
+            8.510575,
+            60.842412
+          ],
+          [
+            8.511591,
+            60.842445
+          ],
+          [
+            8.512478,
+            60.84247
+          ],
+          [
+            8.513356,
+            60.842391
+          ],
+          [
+            8.514653,
+            60.842114
+          ],
+          [
+            8.515437,
+            60.841903
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "s-679",
+      "properties": {
+        "id": "s-679",
+        "category": "slope",
+        "number": "47",
+        "name": "Alpinstien",
+        "difficulty": "blue",
+        "isLit": false,
+        "markerCoord": [
+          8.496073,
+          60.861029
+        ],
+        "geometrySource": "skistar"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.49247,
+            60.861312
+          ],
+          [
+            8.49263,
+            60.861284
+          ],
+          [
+            8.492728,
+            60.861265
+          ],
+          [
+            8.493085,
+            60.861205
+          ],
+          [
+            8.493181,
+            60.861255
+          ],
+          [
+            8.493098,
+            60.861372
+          ],
+          [
+            8.492749,
+            60.861545
+          ],
+          [
+            8.49279,
+            60.861602
+          ],
+          [
+            8.493002,
+            60.861629
+          ],
+          [
+            8.493626,
+            60.861585
+          ],
+          [
+            8.493794,
+            60.861514
+          ],
+          [
+            8.493791,
+            60.86133
+          ],
+          [
+            8.493727,
+            60.861113
+          ],
+          [
+            8.493464,
+            60.860979
+          ],
+          [
+            8.493354,
+            60.860852
+          ],
+          [
+            8.49342,
+            60.860652
+          ],
+          [
+            8.493387,
+            60.860441
+          ],
+          [
+            8.493279,
+            60.860179
+          ],
+          [
+            8.493389,
+            60.860065
+          ],
+          [
+            8.49349,
+            60.860276
+          ],
+          [
+            8.493935,
+            60.860817
+          ],
+          [
+            8.494633,
+            60.861056
+          ],
+          [
+            8.495066,
+            60.861267
+          ],
+          [
+            8.495192,
+            60.861416
+          ],
+          [
+            8.495045,
+            60.861591
+          ],
+          [
+            8.495057,
+            60.861767
+          ],
+          [
+            8.495225,
+            60.861843
+          ],
+          [
+            8.495319,
+            60.861789
+          ],
+          [
+            8.495849,
+            60.861502
+          ],
+          [
+            8.496073,
+            60.861029
+          ],
+          [
+            8.496222,
+            60.860962
+          ],
+          [
+            8.496415,
+            60.860976
+          ],
+          [
+            8.496564,
+            60.861034
+          ],
+          [
+            8.496733,
+            60.861067
+          ],
+          [
+            8.496735,
+            60.861068
+          ],
+          [
+            8.496867,
+            60.86119
+          ],
+          [
+            8.496925,
+            60.86136
+          ],
+          [
+            8.496859,
+            60.861758
+          ],
+          [
+            8.496969,
+            60.861776
+          ],
+          [
+            8.497198,
+            60.861663
+          ],
+          [
+            8.497408,
+            60.861488
+          ],
+          [
+            8.497653,
+            60.861332
+          ],
+          [
+            8.49766,
+            60.861035
+          ],
+          [
+            8.497904,
+            60.860964
+          ],
+          [
+            8.49833,
+            60.860918
+          ],
+          [
+            8.498569,
+            60.860787
+          ],
+          [
+            8.498584,
+            60.860654
+          ],
+          [
+            8.498772,
+            60.860486
+          ],
+          [
+            8.499224,
+            60.860445
+          ],
+          [
+            8.499723,
+            60.860233
+          ],
+          [
+            8.500648,
+            60.859716
+          ],
+          [
+            8.500793,
+            60.859676
+          ],
+          [
+            8.500952,
+            60.859652
+          ],
+          [
+            8.500994,
+            60.859785
+          ],
+          [
+            8.501532,
+            60.8597
+          ],
+          [
+            8.501792,
+            60.859601
+          ],
+          [
+            8.502275,
+            60.859462
+          ],
+          [
+            8.502916,
+            60.859328
+          ],
+          [
+            8.503718,
+            60.859068
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "s-682",
+      "properties": {
+        "id": "s-682",
+        "category": "slope",
+        "number": "48",
+        "name": "Rådyrstien",
+        "difficulty": "green",
+        "isLit": false,
+        "markerCoord": [
+          8.510724,
+          60.861476
+        ],
+        "geometrySource": "skistar"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.509403,
+            60.860156
+          ],
+          [
+            8.509677,
+            60.860234
+          ],
+          [
+            8.510169,
+            60.86086
+          ],
+          [
+            8.510397,
+            60.861153
+          ],
+          [
+            8.510724,
+            60.861476
+          ],
+          [
+            8.511502,
+            60.861662
+          ],
+          [
+            8.512432,
+            60.861638
+          ],
+          [
+            8.512874,
+            60.861738
+          ],
+          [
+            8.513143,
+            60.861845
+          ],
+          [
+            8.513271,
+            60.862016
+          ],
+          [
+            8.513656,
+            60.862558
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "s-701",
+      "properties": {
+        "id": "s-701",
+        "category": "slope",
+        "number": "49",
+        "name": "Sentrumsløypa",
+        "difficulty": "blue",
+        "isLit": false,
+        "markerCoord": [
+          8.542833,
+          60.853618
+        ],
+        "geometrySource": "skistar"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.511918,
+            60.849126
+          ],
+          [
+            8.512405,
+            60.850147
+          ],
+          [
+            8.512694,
+            60.850275
+          ],
+          [
+            8.513147,
+            60.850503
+          ],
+          [
+            8.513759,
+            60.850622
+          ],
+          [
+            8.514369,
+            60.850704
+          ],
+          [
+            8.514922,
+            60.85073
+          ],
+          [
+            8.516044,
+            60.850637
+          ],
+          [
+            8.51672,
+            60.850572
+          ],
+          [
+            8.517308,
+            60.850599
+          ],
+          [
+            8.517796,
+            60.850652
+          ],
+          [
+            8.518427,
+            60.850775
+          ],
+          [
+            8.518895,
+            60.850904
+          ],
+          [
+            8.519815,
+            60.850954
+          ],
+          [
+            8.521011,
+            60.851172
+          ],
+          [
+            8.522294,
+            60.85125
+          ],
+          [
+            8.523436,
+            60.851319
+          ],
+          [
+            8.52556,
+            60.851063
+          ],
+          [
+            8.526966,
+            60.850629
+          ],
+          [
+            8.527613,
+            60.850514
+          ],
+          [
+            8.527813,
+            60.850498
+          ],
+          [
+            8.528907,
+            60.850514
+          ],
+          [
+            8.530141,
+            60.850723
+          ],
+          [
+            8.53115,
+            60.851162
+          ],
+          [
+            8.532416,
+            60.85205
+          ],
+          [
+            8.532652,
+            60.852285
+          ],
+          [
+            8.53277,
+            60.852594
+          ],
+          [
+            8.533296,
+            60.852876
+          ],
+          [
+            8.535044,
+            60.853101
+          ],
+          [
+            8.535389,
+            60.85311
+          ],
+          [
+            8.536224,
+            60.853132
+          ],
+          [
+            8.537641,
+            60.853059
+          ],
+          [
+            8.539078,
+            60.85298
+          ],
+          [
+            8.53939,
+            60.852996
+          ],
+          [
+            8.540155,
+            60.853243
+          ],
+          [
+            8.540582,
+            60.853381
+          ],
+          [
+            8.540784,
+            60.853446
+          ],
+          [
+            8.541289,
+            60.853576
+          ],
+          [
+            8.542179,
+            60.853655
+          ],
+          [
+            8.542833,
+            60.853618
+          ],
+          [
+            8.543499,
+            60.853493
+          ],
+          [
+            8.54367,
+            60.85355
+          ],
+          [
+            8.54367,
+            60.853644
+          ],
+          [
+            8.543273,
+            60.853858
+          ],
+          [
+            8.542791,
+            60.854208
+          ],
+          [
+            8.542426,
+            60.854548
+          ],
+          [
+            8.541943,
+            60.854815
+          ],
+          [
+            8.541868,
+            60.855044
+          ],
+          [
+            8.542061,
+            60.855264
+          ],
+          [
+            8.542597,
+            60.855316
+          ],
+          [
+            8.543254,
+            60.855271
+          ],
+          [
+            8.544121,
+            60.855092
+          ],
+          [
+            8.545838,
+            60.854977
+          ],
+          [
+            8.546986,
+            60.854752
+          ],
+          [
+            8.547404,
+            60.854548
+          ],
+          [
+            8.548091,
+            60.854538
+          ],
+          [
+            8.548294,
+            60.854673
+          ],
+          [
+            8.548273,
+            60.854846
+          ],
+          [
+            8.54794,
+            60.855269
+          ],
+          [
+            8.547973,
+            60.855572
+          ],
+          [
+            8.548219,
+            60.855781
+          ],
+          [
+            8.548734,
+            60.855865
+          ],
+          [
+            8.549775,
+            60.855771
+          ],
+          [
+            8.550977,
+            60.85563
+          ],
+          [
+            8.551438,
+            60.855797
+          ],
+          [
+            8.551556,
+            60.856116
+          ],
+          [
+            8.551245,
+            60.856351
+          ],
+          [
+            8.549861,
+            60.85692
+          ],
+          [
+            8.54911,
+            60.857307
+          ],
+          [
+            8.54808,
+            60.857793
+          ],
+          [
+            8.547565,
+            60.858388
+          ],
+          [
+            8.547125,
+            60.859047
+          ],
+          [
+            8.547222,
+            60.859517
+          ],
+          [
+            8.547533,
+            60.859804
+          ],
+          [
+            8.548069,
+            60.860107
+          ],
+          [
+            8.548252,
+            60.860292
+          ],
+          [
+            8.54853,
+            60.860389
+          ],
+          [
+            8.54956,
+            60.86053
+          ],
+          [
+            8.550172,
+            60.860635
+          ],
+          [
+            8.551395,
+            60.86158
+          ],
+          [
+            8.551849,
+            60.861855
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "s-836",
+      "properties": {
+        "id": "s-836",
+        "category": "slope",
+        "number": "50",
+        "name": "Totteskogen Inn",
+        "difficulty": "green",
+        "isLit": false,
+        "markerCoord": [
+          8.527762,
+          60.859313
+        ],
+        "geometrySource": "skistar"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.518984,
+            60.859406
+          ],
+          [
+            8.51946,
+            60.859397
+          ],
+          [
+            8.521784,
+            60.859203
+          ],
+          [
+            8.524108,
+            60.859033
+          ],
+          [
+            8.524901,
+            60.859035
+          ],
+          [
+            8.527762,
+            60.859313
+          ],
+          [
+            8.52979,
+            60.859711
+          ],
+          [
+            8.530825,
+            60.859934
+          ],
+          [
+            8.534282,
+            60.860184
+          ],
+          [
+            8.534848,
+            60.860163
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "s-857",
+      "properties": {
+        "id": "s-857",
+        "category": "slope",
+        "number": "51",
+        "name": "Valles Snarvei",
+        "difficulty": "green",
+        "isLit": false,
+        "markerCoord": [
+          8.516727,
+          60.860668
+        ],
+        "geometrySource": "skistar"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.515048,
+            60.860249
+          ],
+          [
+            8.515039,
+            60.860425
+          ],
+          [
+            8.515227,
+            60.860528
+          ],
+          [
+            8.516727,
+            60.860668
+          ],
+          [
+            8.517009,
+            60.860746
+          ],
+          [
+            8.517173,
+            60.860876
+          ],
+          [
+            8.517361,
+            60.861228
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "s-903",
+      "properties": {
+        "id": "s-903",
+        "category": "slope",
+        "number": "52",
+        "name": "Fyriløypa",
+        "difficulty": "green",
+        "isLit": false,
+        "markerCoord": [
+          8.54294,
+          60.857479
+        ],
+        "geometrySource": "skistar"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.545838,
+            60.854977
+          ],
+          [
+            8.546284,
+            60.855071
+          ],
+          [
+            8.546493,
+            60.855241
+          ],
+          [
+            8.546406,
+            60.855468
+          ],
+          [
+            8.544897,
+            60.856404
+          ],
+          [
+            8.544709,
+            60.856773
+          ],
+          [
+            8.54294,
+            60.857479
+          ],
+          [
+            8.541514,
+            60.85791
+          ],
+          [
+            8.540827,
+            60.857975
+          ],
+          [
+            8.537253,
+            60.858883
+          ],
+          [
+            8.536118,
+            60.859476
+          ],
+          [
+            8.535484,
+            60.860043
+          ],
+          [
+            8.534848,
+            60.860163
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "s-902",
+      "properties": {
+        "id": "s-902",
+        "category": "slope",
+        "number": "53",
+        "name": "Sentrumsvingen",
+        "difficulty": "blue",
+        "isLit": false,
+        "markerCoord": [
+          8.515176,
+          60.850714
+        ],
+        "geometrySource": "skistar"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.512393,
+            60.844555
+          ],
+          [
+            8.512656,
+            60.844936
+          ],
+          [
+            8.512981,
+            60.845188
+          ],
+          [
+            8.513573,
+            60.84532
+          ],
+          [
+            8.514772,
+            60.845472
+          ],
+          [
+            8.516055,
+            60.845683
+          ],
+          [
+            8.516915,
+            60.845853
+          ],
+          [
+            8.517362,
+            60.846075
+          ],
+          [
+            8.517832,
+            60.846655
+          ],
+          [
+            8.518229,
+            60.847089
+          ],
+          [
+            8.518688,
+            60.847471
+          ],
+          [
+            8.519001,
+            60.847908
+          ],
+          [
+            8.519209,
+            60.848282
+          ],
+          [
+            8.519253,
+            60.848779
+          ],
+          [
+            8.519404,
+            60.849187
+          ],
+          [
+            8.519344,
+            60.849498
+          ],
+          [
+            8.518896,
+            60.84979
+          ],
+          [
+            8.518946,
+            60.850305
+          ],
+          [
+            8.519189,
+            60.850588
+          ],
+          [
+            8.519511,
+            60.850766
+          ],
+          [
+            8.520332,
+            60.85104
+          ]
+        ]
+      }
+    }
+  ]
+}
